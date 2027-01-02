@@ -21,6 +21,7 @@ vim.o.splitright = true
 vim.o.scrolloff = 8
 vim.o.signcolumn = "yes"
 vim.o.cmdheight = 0
+vim.o.winborder = "rounded"
 
 -- backup
 vim.o.swapfile = false
