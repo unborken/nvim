@@ -23,5 +23,5 @@ vim.api.nvim_create_autocmd("LspAttach", {
 })
 
 vim.keymap.set("i", "<C-Space>", function()
-	vim.lsp.completion.get()
+  vim.lsp.completion.get()
 end, { desc = "Trigger LSP completion" })
