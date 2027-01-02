@@ -3,6 +3,7 @@ local M = {}
 local function setup_github_theme()
   require("github-theme").setup({
     options = {
+      hide_end_of_buffer = false,
       modules = {
         diffchar = false,
       },
@@ -23,7 +24,7 @@ local function setup_vague_theme()
       -- keyword = "#787bab",
       -- string = "#8a739a",
       -- number = "#8f729e",
-      
+
       -- higher contrast ver. of the modified vague theme at https://github.com/vimichael/my-nvim-config/blob/main/lua/plugins/colorscheme.lua
       func = "#ce9ebf",
       keyword = "#888cc4",
