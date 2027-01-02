@@ -1,4 +1,4 @@
-local colorschemes = require("colorschemes")
+local colorschemes = require("theme")
 
 local packages = vim.tbl_map(function(item)
   return {
