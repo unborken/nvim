@@ -2,6 +2,11 @@ local M = {}
 
 local function setup_github_theme()
   require("github-theme").setup({
+    options = {
+      modules = {
+        diffchar = false,
+      },
+    },
     groups = {
       all = { StatusLine = { fg = "fg2", bg = "bg2" } },
     },
