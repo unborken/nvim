@@ -32,5 +32,5 @@ vim.g.filetype_v = "verilog"
 
 -- lsp
 vim.opt.completeopt = { "menuone", "noselect", "popup" }
-vim.opt.complete = { "o" }
-vim.opt.autocomplete = true
+vim.o.complete = "o"
+vim.o.autocomplete = true
